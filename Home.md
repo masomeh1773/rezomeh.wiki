@@ -1,4 +1,6 @@
 
+[رساله_کارشناسی_ارشد_معماری_معصومه_مهرداد copy.pdf](https://github.com/masomeh1773/rezomeh/files/13401194/_._._._._.copy.pdf)
+
 ![94542EB8-8359-4EEB-BF85-44433239E916](https://github.com/masomeh1773/rezomeh/assets/146647426/8ac6cd6f-3b3e-40f6-903a-040bd685a520)
 
 ![90445ACC-A1CC-4D91-9F8E-1E05D6807DEF](https://github.com/masomeh1773/rezomeh/assets/146647426/71108beb-ebb3-4eb1-a100-f93810dec1a1)
